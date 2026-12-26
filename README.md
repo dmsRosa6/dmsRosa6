@@ -20,7 +20,7 @@ message broker experiments in Go
 terminal UI framework
 
 [**Kerberos**](https://github.com/dmsRosa6/KerberosFS)
-a file storage service that uses kerberos 
+a file storage service that uses kerberos (my take on it atleast)
 
 ## ✍️ A thought worth keeping
 
